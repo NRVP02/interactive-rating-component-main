@@ -1,0 +1,211 @@
+
+:root{
+    --Orange-500: hsl(25, 97%, 53%);
+    --White: hsl(0, 100%, 100%);
+    --Grey-500: hsl(217, 12%, 63%);
+    --Grey-900: hsl(213, 19%, 18%);
+    --Grey-925: hsla(213, 19%, 18%, 30%);
+    --Grey-950: hsl(216, 12%, 8%);
+    --font-Overpass:"Overpass";
+}
+
+@font-face{
+    font-family:"Overpass";
+    font-style: normal;
+    font-weight:400 700;
+    font-display: swap;
+    src: url("./assets/fonts/Overpass/Overpass-VariableFont_wght.ttf");
+}
+.hidden{
+    display:none ;
+}
+
+body{
+    background-color:black;
+    color:var(--Grey-500);
+    display: grid;
+    height:100vh;
+    place-content: center;
+    box-sizing: content-box; 
+}
+.card{
+    padding: 26px;
+    width: 310px;
+    background-color: var(--Grey-950);
+    border-radius: 16px;
+    font-family:var(--font-Overpass);
+    font-size: .9375rem;
+}
+/* Rating state start */
+.cont-star{
+    margin-bottom:28px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    place-content: center;
+    display: grid;
+    background-color: var(--Grey-925);
+}
+.title{
+    font-weight: 700;
+    font-size: 1.75rem;
+    color:var(--White);
+    margin-bottom: 16px;
+}
+.parrafo{
+    line-height: 1.60rem;
+    margin-bottom:26px;
+}
+.swap-rating{
+    width: auto;
+    display: flex;
+    margin-bottom:28px ;
+    gap: 20px; 
+}
+.rating{ 
+    position: relative;
+     width: 45px;
+    height: 45px;
+     border-radius: 50%;
+      place-content: center;
+    display: grid;
+    background-color: var(--Grey-900);
+    & input{
+         appearance:none ;
+         width: 43px;
+         height:43px;
+         border-radius: 50%;
+         margin: auto;
+         cursor: pointer;
+    }
+    & label{
+        cursor: pointer;
+        position: absolute;
+        top: 16.5px;
+        left: 18px;
+        font-weight: 700;   
+    }
+}
+.button{
+    display: grid;
+    place-content: center;
+   margin-bottom: 10px;
+    
+    & button{
+        width: 300px;
+        background-color: var(--Orange-500);
+        padding: 15px;
+        border-radius: 28px;
+        text-transform:uppercase;
+        font-weight: 700;
+        letter-spacing: .13rem;
+        font-size: 1rem;
+        color: var(--Grey-950);
+        cursor: pointer;
+    }
+}
+
+/* los estados activos*/
+     .rating:focus-within, input:active,
+      button:hover {
+    background-color: var(--White);
+   color: var(--Grey-950);
+}
+.rating:hover{
+     background-color: var(--Orange-500);
+     color:var(--Grey-950)
+}/*   Rating state end */
+
+
+.Thank-you-state{
+    
+    text-align: center;
+    & img{
+        margin-bottom: 20px;
+        margin-top: 10px;
+    }
+
+    & .note{
+      
+      background-color: var(--Grey-925);  
+      border-radius: 16px;
+      padding: 9px;
+      width: 170px;
+      margin: auto;
+      color: var(--Orange-500); 
+    }
+    & h2{
+        margin-top: 36px;
+        margin-bottom: 20px;
+        font-size: 1.65rem;
+        color:var(--White);
+        font-weight: 700;
+    }
+    & .parrafo-thank{
+       line-height: 1.60rem;
+       margin-bottom:  12px; 
+    }
+}
+
+
+
+@media(min-width:900px){
+   .card{
+     width: 345px;
+     border-radius: 26px;
+     padding: 30px;
+   }
+   .cont-star{
+     margin-top: 2px;
+     margin-bottom:38px;
+   }
+   .title{
+     font-size: 1.65rem;
+      margin-bottom: 12px;
+   }
+   .parrafo{
+    line-height: 1.55rem;
+    margin-bottom:22px;
+  }
+  .swap-rating{
+    gap: 22px; 
+   }
+   .rating{ 
+     width: 50px;
+    height: 50px;
+    & input{
+         width: 48px;
+         height:48px;
+    }
+    & label{
+        top: 18px;
+        left: 21px;   
+    }
+   } 
+  .button{
+     margin-bottom: 0px;
+    & button{
+        width: 340px;
+        padding: 13px;
+        border-radius: 28px;
+        font-size: 0.9rem;
+    }
+}
+
+
+.Thank-you-state{
+   width: 340px;
+    & img{
+        margin-bottom: 26px;
+        margin-top: 17px;
+    }
+    & h2{
+        margin-top: 40px;
+        margin-bottom: 12px;
+    }
+    & .parrafo-thank{
+       line-height: 1.55rem;
+       margin-bottom:  6px; 
+    }
+  }
+}

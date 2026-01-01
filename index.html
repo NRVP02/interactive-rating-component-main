@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Interactive rating component</title>
+  <link href="styles.css" rel="stylesheet">
+  <link href="reset.css" rel="stylesheet">
+</head>
+<body>
+<main class="card"> 
+  <div class="Rating-state "> <!-- Rating state start -->
+    <div class="cont-star">
+      <img src="./assets/images/icon-star.svg" alt="icon star">
+    </div> 
+   
+    <form action="" id="form">
+     <fieldset>
+       <legend> <h1 class="title">How did we do?</h1>
+         <p class="parrafo">Please let us know how we did with your support request. All feedback is appreciated 
+         to help us improve our offering!
+         </p>
+       </legend>
+
+     <div class="swap-rating">
+      <div class="rating">
+        <input type="radio" id="rating1"
+               name="rating" value="1" required />
+        <label for="rating1">1</label>
+      </div> 
+
+       <div class="rating">
+        <input type="radio" id="rating2"
+               name="rating" value="2" />
+        <label for="rating2">2</label>
+      </div>
+
+       <div class="rating">
+        <input type="radio" id="rating3"
+               name="rating" value="3" />
+        <label for="rating3">3</label>
+      </div>
+
+       <div class="rating">
+        <input type="radio" id="rating4"
+               name="rating" value="4" />
+        <label for="rating4">4</label>
+      </div>
+
+       <div class="rating">
+        <input type="radio" id="rating5"
+               name="rating" value="5" />
+        <label for="rating5">5</label>
+      </div>
+    </div>
+      <div class="button">
+       <button type="submit">  Submit  </button>
+      </div>  
+     </fieldset>
+    </form>
+  <!-- Rating state end -->
+  </div>
+
+<div class="Thank-you-state hidden">
+  <img src="./assets/images/illustration-thank-you.svg" alt="illustration thank you">
+  <div class="note">
+   <p>You selected <span id="selected"> </span>  out of 5</p> 
+  </div>
+  <h2 > Thank you!</h2>
+
+  <p class="parrafo-thank" > We appreciate you taking the time to give a rating. If you ever need more support, 
+      don’t hesitate to get in touch!</p>
+ 
+</div>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
